@@ -1,0 +1,40 @@
+# Harmonogram rozwoju
+
+Status: 27 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapisujemy w CHANGELOG.md; nie zmieniamy numerów wstecz.
+
+| Etap | Zakres | Status |
+| --- | --- | --- |
+| 1 | Fundament źródłowy | Wykonany roboczo; ograniczenia w SOURCES.md |
+| 2 | Projekt wizualny i strona główna | W realizacji |
+| 3 | Cyfrowa biblioteka | Planowany |
+| 4 | Ludność i terytorium | Planowany |
+| 5 | Dawny ubiór Kaszubów | Planowany |
+| 6 | Kultura materialna | Planowany |
+| 7 | Kultura społeczna | Planowany |
+| 8 | Kultura duchowa | Planowany |
+| 9 | Dawna kaszubszczyzna | Planowany |
+| 10 | Interaktywny atlas Kaszub | Planowany |
+| 11 | Galeria historyczna | Planowany |
+| 12 | Encyklopedia dawnych Kaszub | Planowany |
+
+## Etap 2
+
+- 2.0 Dokumentacja i organizacja — dokumenty bazowe, rejestr ograniczeń, zasady pracy. Odbiór: siedem dokumentów bazowych zapisanych i odczytanych z repozytorium.
+- 2.1 Identyfikacja wizualna — logotyp typograficzny, typografia, paleta, sposób opisu obiektów; wybór zweryfikowanych ilustracji. Odbiór: aktualny DESIGN.md i spójna makieta.
+- 2.2 Architektura serwisu — hierarchia działów, stabilne adresy, nawigacja, model metadanych. Odbiór: mapa serwisu i działające przejścia.
+- 2.3 Strona główna — implementacja i pierwsza publikacja GitHub Pages. Odbiór: potwierdzone wdrożenie i działający adres.
+- 2.4 Wzorce podstron — artykuł, źródło, obiekt, biografia, mapa i hasło. Odbiór: reprezentatywne wzorce bez fikcyjnych danych.
+- 2.5 System dokumentowania źródeł — przypisy, bibliografia, identyfikatory, oznaczenia rodzaju świadectwa i pewności. Odbiór: ścieżka od twierdzenia do konkretnej strony źródła.
+- 2.6 Testy i odbiór — sprawdzenie urządzeń mobilnych, klawiatury, czytelności, odnośników, SEO i zgodności z metodologią. Odbiór: zapis wyników i usterek.
+
+## Etapy 3–12
+
+Każdy dział rozwijamy od audytu dostępnych źródeł, poprzez opracowania i kontrolę praw, do publikacji i testów. Dokładne podetapy ustalamy przed rozpoczęciem danego etapu. Nie publikujemy pustych stron jako ukończonych działów.
+
+## Bramka publikacji
+
+1. Treść zweryfikowana i opisana zgodnie z METHODOLOGY.md.
+2. Źródła i prawa do materiałów wizualnych udokumentowane.
+3. Działające linki, poprawny układ mobilny i dostępność.
+4. Zapis zmian w CHANGELOG.md i aktualizacja TODO.md.
+5. Potwierdzenie wdrożenia niezależnie od potwierdzenia zapisu w GitHub.

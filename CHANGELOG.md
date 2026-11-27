@@ -1,0 +1,19 @@
+# Historia zmian
+
+## 2026-11-27 — etap 2.0
+
+- Inicjalizacja repozytorium i dokumentacji projektowej.
+- Zachowanie uzgodnionego harmonogramu 12 etapów oraz podetapów 2.0–2.6.
+- Utrwalenie zasad krytyki źródeł, praw do materiałów wizualnych i identyfikacji.
+- Odnotowanie ograniczeń dostępności archiwum zbiorczego i paczek ZIP; scalony PDF pozostaje podstawą roboczą.
+- Decyzja wstępna: lekka architektura statyczna, oddzielne rejestry identyfikatorów i statusy weryfikacji.
+
+Nie jest to publikacja strony WWW. Logotyp, makieta, treści i wdrożenie GitHub Pages pozostają do wykonania.
+
+## Wcześniejszy stan — etap 1
+
+Opracowania robocze powstały poza tym repozytorium: 35 pakietów, faksymile, odczyty, karty dowodowe, katalogi i skorowidze. Nie przeniesiono ich do repozytorium publicznego ani nie zweryfikowano ponownie ich całej zawartości. Szczegóły w SOURCES.md.
+
+## Zasada
+
+Każda istotna zmiana otrzymuje datę, zakres, uzasadnienie i informację o wyniku weryfikacji. Oddzielamy zmiany zapisane w repozytorium od faktycznie wdrożonych. Zachowujemy historię decyzji.
