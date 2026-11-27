@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "routes": [
+    {
+      "slug": "",
+      "title": "Dawne Kaszuby",
+      "group": "home",
+      "stage": 2,
+      "status": "prototype",
+      "description": "Cyfrowe archiwum dziedzictwa Kaszubów."
+    },
+    {
+      "slug": "ludnosc-i-terytorium",
+      "title": "Ludność i terytorium",
+      "group": "temat",
+      "stage": 4,
+      "status": "planned",
+      "description": "Osadnictwo, grupy etnograficzne, nazewnictwo i historyczny zasięg."
+    },
+    {
+      "slug": "dawny-ubior",
+      "title": "Dawny ubiór",
+      "group": "temat",
+      "stage": 5,
+      "status": "planned",
+      "description": "Odzież codzienna i świąteczna, materiały, barwy, kroje i odmiany regionalne."
+    },
+    {
+      "slug": "kultura-materialna",
+      "title": "Kultura materialna",
+      "group": "temat",
+      "stage": 6,
+      "status": "planned",
+      "description": "Dom, zagroda, rolnictwo, rybołówstwo, rzemiosło i pożywienie."
+    },
+    {
+      "slug": "kultura-spoleczna",
+      "title": "Kultura społeczna",
+      "group": "temat",
+      "stage": 7,
+      "status": "planned",
+      "description": "Rodzina, wspólnota, praca i obrzędy życia."
+    },
+    {
+      "slug": "kultura-duchowa",
+      "title": "Kultura duchowa",
+      "group": "temat",
+      "stage": 8,
+      "status": "planned",
+      "description": "Wierzenia, podania, pieśni, muzyka i obrzędowość."
+    },
+    {
+      "slug": "jezyk",
+      "title": "Dawna kaszubszczyzna",
+      "group": "temat",
+      "stage": 9,
+      "status": "planned",
+      "description": "Gwary, dawne zapisy, słownictwo i przemiany językowe."
+    },
+    {
+      "slug": "biblioteka",
+      "title": "Biblioteka",
+      "group": "archiwum",
+      "stage": 3,
+      "status": "prototype",
+      "description": "Katalog publikacji, autorów i źródeł; na razie pojedynczy rekord bibliograficzny."
+    },
+    {
+      "slug": "atlas",
+      "title": "Atlas historyczny",
+      "group": "archiwum",
+      "stage": 10,
+      "status": "planned",
+      "description": "Miejscowości, mapy, zasięgi gwar i granice historyczne."
+    },
+    {
+      "slug": "galeria",
+      "title": "Galeria historyczna",
+      "group": "archiwum",
+      "stage": 11,
+      "status": "planned",
+      "description": "Fotografie, ryciny, dokumenty i zabytki z opisami pochodzenia."
+    },
+    {
+      "slug": "encyklopedia",
+      "title": "Encyklopedia",
+      "group": "archiwum",
+      "stage": 12,
+      "status": "planned",
+      "description": "Hasła, osoby, przedmioty, miejsca i powiązania źródłowe."
+    },
+    {
+      "slug": "o-projekcie",
+      "title": "O projekcie",
+      "group": "informacje",
+      "stage": 2,
+      "status": "prototype",
+      "description": "Cel, metodologia i stan opracowań."
+    }
+  ]
+}

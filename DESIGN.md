@@ -41,3 +41,7 @@ Lekki statyczny HTML/CSS/JS na GitHub Pages, bez obowiązkowego frameworka i bac
 - Dodatkowe tokeny: jasny papier #F7F4EC, linia #B8B8AC. Kontrast podstawowych par obliczono: #292D2B / #E9E4D8: 11.00:1; #435449 / #E9E4D8: 6.36:1; #F7F4EC / #435449: 7.34:1; #F7F4EC / #435D6C: 6.32:1; #80604E / #F7F4EC: 5.16:1. To nie jest pełny audyt dostępności.
 - Na razie świadomie zrezygnowano z fotografii. Plansza bibliograficzna jest oznaczoną autorską kompozycją, nie reprodukcją okładki. Weryfikacja praw i wybór autentycznych ilustracji pozostają otwarte.
 - Makieta ma breakpointy 760 i 430 px, nawigację kotwicową, link pomijający nagłówek, widoczny focus i ograniczenie ruchu. Testy renderowania i docelowa nawigacja pozostają do wykonania. Nie jest to wdrożenie Pages.
+
+## Architektura 2.2
+
+Prototyp nawigacji znajduje się w docs/, z osobnym CSS i znakiem. Zachowano makietę 2.1 jako punkt odniesienia dla docelowej strony głównej. Dwie grupy nawigacyjne: Dziedzictwo i Archiwum. Szczegóły w ARCHITECTURE.md.

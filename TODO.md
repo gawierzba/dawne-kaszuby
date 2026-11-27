@@ -1,6 +1,6 @@
 # Zadania otwarte
 
-## Następny krok — 2.1
+## Pozostałe prace wizualne — 2.1
 
 - [x] Zaprojektować znak i logotyp typograficzny, wybrać systemowe stosy fontów.
 - [ ] Sprawdzić renderowanie znaków historycznych na urządzeniach.
@@ -9,9 +9,11 @@
 - [ ] Wybrać możliwe autentyczne materiały wizualne; ustalić ich pochodzenie i prawa. Jeśli brak pewności, użyć typografii zamiast niezweryfikowanego zdjęcia.
 - [x] Zaktualizować DESIGN.md po decyzjach.
 
-## Kolejne prace etapu 2
+## Następny krok — 2.3 i kolejne prace etapu 2
 
-- [ ] Ustalić strukturę adresów, nawigacji, katalogów i rejestrów danych (2.2).
+- [x] Ustalić strukturę adresów, nawigacji, katalogów i rejestrów danych (2.2).
+- [x] Utworzyć prototyp 12 stron i sprawdzić statycznie ich odnośniki.
+- [ ] Przy wdrożeniu przetestować nawigację w przeglądarce i uaktualnić statusy indeksowania.
 - [ ] Zbudować stronę główną i skonfigurować GitHub Pages (2.3).
 - [ ] Opracować wzorce podstron (2.4).
 - [ ] Zaimplementować system przypisów, ID i statusów weryfikacji (2.5).

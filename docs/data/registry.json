@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "DK-SRC-0001",
+      "title": "Kaszubi. Kultura ludowa i język",
+      "authors": [
+        "Friedrich Lorentz",
+        "Adam Fischer",
+        "Tadeusz Lehr-Spławiński"
+      ],
+      "publicationPlace": "Toruń",
+      "publicationYear": 1934,
+      "series": "Pamiętnik Instytutu Bałtyckiego, t. XVI",
+      "language": "pl",
+      "verification": "metadata",
+      "access": "working-copy-only",
+      "publicUrl": null,
+      "rights": "unresolved",
+      "publicationStatus": "bibliographic-record",
+      "note": "Rekord bibliograficzny. Robocza kolacja nie jest pełną edycją krytyczną. Brak zweryfikowanego publicznego odnośnika do egzemplarza."
+    }
+  ],
+  "evidence": [],
+  "articles": [],
+  "objects": [],
+  "places": [],
+  "people": [],
+  "terms": [],
+  "maps": []
+}

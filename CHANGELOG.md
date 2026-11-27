@@ -1,5 +1,13 @@
 # Historia zmian
 
+## 2026-11-27 — etap 2.2
+
+- Zdefiniowano 12 trwałych adresów, dwie grupy nawigacyjne i sekcję informacyjną.
+- Dodano statyczny prototyp pod docs/, wspólny CSS, ścieżki nawigacyjne, stopki i jawnie oznaczone zapowiedzi działów.
+- Dodano manifest tras oraz rejestr danych z jednym rekordem bibliograficznym DK-SRC-0001; pozostałe kolekcje puste.
+- Udokumentowano model relacji i plan wdrożenia Pages z /docs. Nie uruchomiono jeszcze Pages ani nie przeprowadzono testów przeglądarkowych.
+
+
 ## 2026-11-27 — etap 2.1 (makieta)
 
 - Dodano makietę HTML i współczesny znak SVG otwartej księgi.
