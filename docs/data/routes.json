@@ -6,7 +6,7 @@
       "title": "Dawne Kaszuby",
       "group": "home",
       "stage": 2,
-      "status": "prototype",
+      "status": "ready-for-deployment",
       "description": "Cyfrowe archiwum dziedzictwa Kaszubów."
     },
     {
@@ -63,7 +63,7 @@
       "group": "archiwum",
       "stage": 3,
       "status": "prototype",
-      "description": "Katalog publikacji, autorów i źródeł; na razie pojedynczy rekord bibliograficzny."
+      "description": "Katalog publikacji, autorów i źródeł; pierwszy rekord z odnośnikiem do RCIN."
     },
     {
       "slug": "atlas",
