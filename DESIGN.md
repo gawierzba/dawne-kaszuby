@@ -45,3 +45,7 @@ Lekki statyczny HTML/CSS/JS na GitHub Pages, bez obowiązkowego frameworka i bac
 ## Architektura 2.2
 
 Prototyp nawigacji znajduje się w docs/, z osobnym CSS i znakiem. Zachowano makietę 2.1 jako punkt odniesienia dla docelowej strony głównej. Dwie grupy nawigacyjne: Dziedzictwo i Archiwum. Szczegóły w ARCHITECTURE.md.
+
+## Etap 2.3 — strona główna
+
+Makieta 2.1 stała się podstawą strony głównej w docs/index.html. Dodano powiązania z istniejącymi działami, biblioteką i archiwum. Plansza tytułowa jest kompozycją typograficzną, nie skanem okładki. Dodano odnośnik do katalogu RCIN; nie publikujemy reprodukcji bez kontroli pochodzenia i praw. Aktywacja Pages oraz testy przeglądarkowe pozostają otwarte.
