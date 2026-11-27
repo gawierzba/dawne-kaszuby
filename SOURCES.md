@@ -8,6 +8,8 @@ Friedrich Lorentz, Adam Fischer, Tadeusz Lehr-Spławiński, *Kaszubi. Kultura lu
 
 Dostęp roboczy: scalony plik PDF `KASZUBI_1934_CALY_TOM_SCALONY_FAKSYMILE_I_KOLACJA.pdf`, 469 stron, ok. 146,1 MB według metadanych Biblioteki. Dostęp do treści i skanów potwierdzono w projekcie. Plik zawiera reprodukcje i roboczą kolację wybranych miejsc; nie jest pełną edycją krytyczną. Paginacja pliku różni się od druku. Przy cytowaniu sprawdzić konkretny fragment oraz bibliografię i przypisy. Prawa do publicznego wykorzystania poszczególnych ilustracji i reprodukcji: do ustalenia.
 
+Publiczny opis egzemplarza: [RCIN – Instytut Slawistyki PAN](https://rcin.org.pl/is/dlibra/publication/6123/edition/4831?language=pl), sygn. IS PAN 26.30601, identyfikator oai:rcin.org.pl:4831, format DjVu. Opis sprawdzony 27.11.2026: dostęp otwarty, prawa oznaczone przez RCIN jako domena publiczna. Nie jest to samodzielna weryfikacja praw do wszystkich ilustracji; nie pobrano ani nie skontrolowano całego egzemplarza w tym podetapie. 
+
 Powiązane materiały robocze (nie są niezależnymi świadectwami):
 - 35 numerowanych pakietów etapu 1: nazwy widoczne w Bibliotece; integralność i kompletność treści niezweryfikowane.
 - Kompaktowe faksymile 172 skanów: widoczne w Bibliotece.
