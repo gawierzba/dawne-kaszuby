@@ -6,7 +6,7 @@ Dwa obszary nawigacji: sześć działów tematycznych (dziedzictwo) oraz cztery 
 
 | Adres względny | Dział | Etap | Stan |
 | --- | --- | --- | --- |
-| / | Dawne Kaszuby | 2 | prototyp |
+| / | Dawne Kaszuby | 2 | gotowa do wdrożenia |
 | /ludnosc-i-terytorium/ | Ludność i terytorium | 4 | planowany |
 | /dawny-ubior/ | Dawny ubiór | 5 | planowany |
 | /kultura-materialna/ | Kultura materialna | 6 | planowany |
@@ -30,7 +30,7 @@ Adresy są względem katalogu witryny, nie domeny (np. GitHub Pages może używa
 - design/ — zachowane wcześniejsze makiety, poza katalogiem wdrożenia.
 - dokumenty Markdown w korzeniu — dokumentacja projektu.
 
-W etapie 2.2 strony są statyczne, dostępne bez JS i oznaczone noindex. Wszystkie 12 adresów mają realne pliki, 9 sekcji planowanych jest jawnie opisanych jako zapowiedzi. Etap 2.3 zastąpi prototyp strony głównej projektem docelowym i skonfiguruje Pages. Nie publikować pustych działów jako gotowych; noindex dla zapowiedzi pozostaje do czasu opracowania. Nie wymaga to serwera aplikacji.
+W etapie 2.2 strony są statyczne, dostępne bez JS i oznaczone noindex. Wszystkie 12 adresów mają realne pliki, 9 sekcji planowanych jest jawnie opisanych jako zapowiedzi. Etap 2.3 zastąpił prototyp strony głównej projektem docelowym. Aktywacja Pages pozostaje otwarta. Strona główna ma metadane do indeksowania, a pozostałe strony zachowują noindex do chwili opracowania. Nie publikować pustych działów jako gotowych; noindex dla zapowiedzi pozostaje do czasu opracowania. Nie wymaga to serwera aplikacji.
 
 Manifest docs/data/routes.json jest rejestrem adresów i statusów. Nawigacja jest obecnie zapisana w HTML (bez JS); przy zmianie manifestu uaktualnić wszystkie strony. Generator statyczny będzie uzasadniony wraz ze wzrostem liczby stron. Nie ma jeszcze automatycznej synchronizacji. Docelowe ścieżki szczegółowe: biblioteka/<slug>/, <dzial>/<slug>/, atlas/<slug>/, galeria/<slug>/, encyklopedia/<slug>/ — nie są jeszcze utworzonymi adresami. Wyszukiwarkę uruchamiamy dopiero po zbudowaniu indeksu treści, nie dodajemy niedziałającego pola.
 
@@ -51,7 +51,7 @@ Rejestr docs/data/registry.json ma wersję 1, jeden rekord bibliograficzny i pus
 
 Relacje: evidence.sourceId -> sources; articles.evidenceIds -> evidence; sourceIds -> sources; placeIds -> places; terms.evidenceIds -> evidence. Pola wielowartościowe są tablicami ID; brak wiedzy w polu skalarnym to null, nie domysł. Pole verification (status odczytu) nie jest oceną prawdziwości świadectwa; typ przekazu i niepewność zapisujemy oddzielnie. Prawa do ilustracji i źródła są oddzielne od statusu dostępu. Data publikacji i data obserwacji nie są zamienne. Geometria historyczna wymaga źródła, okresu i zakresu niepewności. Nie wstawiamy współczesnych granic jako historycznych.
 
-Rejestr publiczny nie może zawierać ścieżek prywatnych, pełnych roboczych transkrypcji ani materiałów bez ustalonego prawa do publikacji. Rekord bibliograficzny DK-SRC-0001 nie udostępnia egzemplarza cyfrowego; publicUrl = null. Rozbudowa i pełna walidacja rekordów merytorycznych w etapach 2.5 i 3.
+Rejestr publiczny nie może zawierać ścieżek prywatnych, pełnych roboczych transkrypcji ani materiałów bez ustalonego prawa do publikacji. Rekord bibliograficzny DK-SRC-0001 zawiera odnośnik do publicznego opisu RCIN (publicUrl); nie udostępniamy własnej kopii roboczej. Rozbudowa i pełna walidacja rekordów merytorycznych w etapach 2.5 i 3.
 
 ## Nawigacja i dostępność
 
