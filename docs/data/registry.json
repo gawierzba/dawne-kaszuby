@@ -14,11 +14,15 @@
       "series": "Pamiętnik Instytutu Bałtyckiego, t. XVI",
       "language": "pl",
       "verification": "metadata",
-      "access": "working-copy-only",
-      "publicUrl": null,
-      "rights": "unresolved",
+      "access": "external-catalog-open",
+      "publicUrl": "https://rcin.org.pl/is/dlibra/publication/6123/edition/4831?language=pl",
+      "rights": "public-domain-as-labelled-by-RCIN",
       "publicationStatus": "bibliographic-record",
-      "note": "Rekord bibliograficzny. Robocza kolacja nie jest pełną edycją krytyczną. Brak zweryfikowanego publicznego odnośnika do egzemplarza."
+      "note": "Opis RCIN sprawdzony; katalog oznacza zasób jako otwarty i domenę publiczną. Odczyt konkretnych stron i prawa do poszczególnych ilustracji wymagają osobnej weryfikacji. Kopia robocza projektu nie jest publikowana.",
+      "repository": "Biblioteka Instytutu Slawistyki PAN",
+      "shelfmark": "26.30601",
+      "externalId": "oai:rcin.org.pl:4831",
+      "metadataChecked": "2026-11-27"
     }
   ],
   "evidence": [],
