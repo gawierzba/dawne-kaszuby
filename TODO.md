@@ -14,7 +14,9 @@
 - [x] Ustalić strukturę adresów, nawigacji, katalogów i rejestrów danych (2.2).
 - [x] Utworzyć prototyp 12 stron i sprawdzić statycznie ich odnośniki.
 - [ ] Przy wdrożeniu przetestować nawigację w przeglądarce i uaktualnić statusy indeksowania.
-- [ ] Zbudować stronę główną i skonfigurować GitHub Pages (2.3).
+- [x] Zbudować stronę główną na podstawie makiety (2.3).
+- [x] Uzupełnić pierwszy rekord bibliograficzny o publiczny opis RCIN.
+- [ ] Aktywować GitHub Pages (main /docs) w ustawieniach repozytorium i potwierdzić działanie witryny. Dostępne narzędzia GitHub nie udostępniają zmiany konfiguracji Pages.
 - [ ] Opracować wzorce podstron (2.4).
 - [ ] Zaimplementować system przypisów, ID i statusów weryfikacji (2.5).
 - [ ] Przeprowadzić testy oraz potwierdzić działanie witryny (2.6).
@@ -31,7 +33,7 @@
 
 Archiwum zbiorcze ok. 895 MB niedostępne; część pojedynczych ZIP jest widoczna, lecz nieczytelna dla narzędzi. Brak porównania kompletności. Scalony PDF dostępny do konsultacji; nie jest pełną transkrypcją krytyczną. Nie blokuje to prac nad stroną, lecz blokuje twierdzenia zależne wyłącznie od nieodczytanych materiałów.
 
-Prawa do konkretnych materiałów wizualnych i stan GitHub Pages pozostają nieustalone. Nie publikować materiałów bez ustalenia warunków wykorzystania. Nie deklarować uruchomienia witryny przed testem.
+Prawa do konkretnych materiałów wizualnych i publiczne wdrożenie GitHub Pages pozostają niepotwierdzone. Nie publikować materiałów bez ustalenia warunków wykorzystania. Nie deklarować uruchomienia witryny przed testem.
 
 ## Procedura wznowienia pracy
 
