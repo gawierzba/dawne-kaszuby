@@ -8,7 +8,7 @@ Badamy przede wszystkim kulturę sprzed współczesnej instytucjonalizacji i sta
 
 ## Stan projektu
 
-Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wizualny i strona główna, dokumentacja (2.0) zakończona, makieta identyfikacji (2.1) zapisana do przeglądu, architektura (2.2) z prototypem nawigacji przygotowana. Strona publiczna jeszcze nie działa. Docelowy hosting: GitHub Pages.
+Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wizualny i strona główna, dokumentacja (2.0) zakończona, makieta identyfikacji (2.1) zapisana do przeglądu, architektura (2.2) z prototypem nawigacji przygotowana. Strona główna (2.3) jest zapisana w docs/index.html i gotowa do włączenia GitHub Pages; publiczne wdrożenie niepotwierdzone.
 
 ## Makieta
 
@@ -16,7 +16,7 @@ Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wiz
 
 ## Architektura
 
-[ARCHITECTURE.md](ARCHITECTURE.md) — adresy, model danych, organizacja witryny. [Prototyp nawigacji](docs/index.html) (kod HTML, nie wdrożona witryna).
+[ARCHITECTURE.md](ARCHITECTURE.md) — adresy, model danych, organizacja witryny. [Strona główna](docs/index.html) (kod HTML). Publikacja: Settings → Pages → Deploy from a branch → main → /docs → Save. Oczekiwany adres: https://gawierzba.github.io/dawne-kaszuby/.
 
 ## Dokumentacja
 
