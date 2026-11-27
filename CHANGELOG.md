@@ -1,5 +1,13 @@
 # Historia zmian
 
+## 2026-11-27 — etap 2.3 (implementacja)
+
+- Połączono makietę 2.1 z architekturą 2.2 i zapisano docelową stronę główną.
+- Dodano nawigację do działów, metadane SEO i sekcję narzędzi archiwum.
+- Zweryfikowano opis katalogowy podstawowego źródła w RCIN i dodano odnośnik, sygnaturę oraz informację o oznaczeniu praw przez instytucję. Nie zweryfikowano całego egzemplarza ani poszczególnych ilustracji.
+- Publiczne wdrożenie GitHub Pages niepotwierdzone. Konfiguracja main /docs wymaga włączenia w ustawieniach repozytorium.
+
+
 ## 2026-11-27 — etap 2.2
 
 - Zdefiniowano 12 trwałych adresów, dwie grupy nawigacyjne i sekcję informacyjną.
