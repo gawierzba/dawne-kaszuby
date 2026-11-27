@@ -1,5 +1,12 @@
 # Historia zmian
 
+## 2026-11-27 — etap 2.1 (makieta)
+
+- Dodano makietę HTML i współczesny znak SVG otwartej księgi.
+- Ustalono systemowe stosy fontów i dodatkowe tokeny; obliczono kontrast podstawowych par.
+- Zastosowano kompozycję typograficzną zamiast niezweryfikowanej fotografii.
+- Projekt zapisany do przeglądu, nie wdrożony na GitHub Pages; testy wizualne i materiały archiwalne otwarte.
+
 ## 2026-11-27 — etap 2.0
 
 - Inicjalizacja repozytorium i dokumentacji projektowej.

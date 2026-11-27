@@ -1,6 +1,6 @@
 # Identyfikacja wizualna — założenia
 
-Status: kierunek ustalony, projekt szczegółowy w podetapie 2.1.
+Status: projekt 2.1 zapisany do przeglądu.
 
 ## Charakter
 
@@ -14,7 +14,7 @@ Nowoczesne muzeum i archiwum, nie portal turystyczny ani festynowy. Subtelna fak
 | morze | #435D6C | biblioteka, atlas |
 | drewno | #80604E | akcenty kultury materialnej |
 
-Kontrast tekstu i stanów interaktywnych sprawdzić przed zatwierdzeniem. Kolor nie jest jedynym nośnikiem znaczenia. Nagłówki szeryfowe; tekst i interfejs czytelne, z obsługą polskich, kaszubskich i historycznych znaków. Dobór konkretnych fontów i licencji odłożony do 2.1. Bez obowiązkowego pobierania zewnętrznych fontów.
+Kontrast tekstu i stanów interaktywnych sprawdzić przed zatwierdzeniem. Kolor nie jest jedynym nośnikiem znaczenia. Nagłówki szeryfowe; tekst i interfejs czytelne, z obsługą polskich, kaszubskich i historycznych znaków. Wybrano systemowe stosy Georgia / Times New Roman oraz system-ui / Segoe UI. Brak dystrybucji fontów i zewnętrznych żądań. Obsługę znaków historycznych należy sprawdzać dla konkretnych cytatów.
 
 ## Strona główna
 
@@ -33,3 +33,11 @@ Spójny nagłówek i stopka, ale indywidualne układy działów. Powrót na gór
 ## Technika — decyzja wstępna
 
 Lekki statyczny HTML/CSS/JS na GitHub Pages, bez obowiązkowego frameworka i backendu. Adresy względne do katalogu projektu. Wersjonowanie w Git; zoptymalizowane media, ładowanie leniwe poza pierwszym ekranem, metadane SEO, czytelne trwałe adresy. Rozbudowę o generator statyczny rozważymy przy większej liczbie artykułów. Wdrożenie i testy pozostają do wykonania.
+
+## Projekt 2.1 — makieta i znak
+
+- [Makieta HTML](design/makieta-2-1.html): typograficzny hero, kontrastowa plansza bibliograficzna, sześć obszarów badań, osobna sekcja biblioteki i metody. Działy są zapowiedziami, nie fikcyjnymi artykułami.
+- [Znak SVG](design/znak.svg): otwarta księga w ramie; współczesny znak projektu, nie historyczny symbol kaszubski. Logotyp tekstowy obok znaku.
+- Dodatkowe tokeny: jasny papier #F7F4EC, linia #B8B8AC. Kontrast podstawowych par obliczono: #292D2B / #E9E4D8: 11.00:1; #435449 / #E9E4D8: 6.36:1; #F7F4EC / #435449: 7.34:1; #F7F4EC / #435D6C: 6.32:1; #80604E / #F7F4EC: 5.16:1. To nie jest pełny audyt dostępności.
+- Na razie świadomie zrezygnowano z fotografii. Plansza bibliograficzna jest oznaczoną autorską kompozycją, nie reprodukcją okładki. Weryfikacja praw i wybór autentycznych ilustracji pozostają otwarte.
+- Makieta ma breakpointy 760 i 430 px, nawigację kotwicową, link pomijający nagłówek, widoczny focus i ograniczenie ruchu. Testy renderowania i docelowa nawigacja pozostają do wykonania. Nie jest to wdrożenie Pages.

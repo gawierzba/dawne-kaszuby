@@ -8,7 +8,11 @@ Badamy przede wszystkim kulturę sprzed współczesnej instytucjonalizacji i sta
 
 ## Stan projektu
 
-Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wizualny i strona główna, rozpoczęty od dokumentacji (2.0). Strona publiczna jeszcze nie działa. Docelowy hosting: GitHub Pages.
+Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wizualny i strona główna, dokumentacja (2.0) zakończona, makieta identyfikacji (2.1) zapisana do przeglądu. Strona publiczna jeszcze nie działa. Docelowy hosting: GitHub Pages.
+
+## Makieta
+
+[Projekt strony głównej (HTML)](design/makieta-2-1.html) — prototyp, nie wdrożona witryna. Znak projektu: [SVG](design/znak.svg).
 
 ## Dokumentacja
 

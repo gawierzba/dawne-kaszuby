@@ -19,8 +19,8 @@ Status: 27 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapi
 
 ## Etap 2
 
-- 2.0 Dokumentacja i organizacja — dokumenty bazowe, rejestr ograniczeń, zasady pracy. Odbiór: siedem dokumentów bazowych zapisanych i odczytanych z repozytorium.
-- 2.1 Identyfikacja wizualna — logotyp typograficzny, typografia, paleta, sposób opisu obiektów; wybór zweryfikowanych ilustracji. Odbiór: aktualny DESIGN.md i spójna makieta.
+- 2.0 Dokumentacja i organizacja — wykonano, dokumenty bazowe, rejestr ograniczeń, zasady pracy. Odbiór: siedem dokumentów bazowych zapisanych i odczytanych z repozytorium.
+- 2.1 Identyfikacja wizualna — makieta i znak zapisane; do przeglądu wizualnego i doboru materiałów, logotyp typograficzny, typografia, paleta, sposób opisu obiektów; wybór zweryfikowanych ilustracji. Odbiór: aktualny DESIGN.md i spójna makieta.
 - 2.2 Architektura serwisu — hierarchia działów, stabilne adresy, nawigacja, model metadanych. Odbiór: mapa serwisu i działające przejścia.
 - 2.3 Strona główna — implementacja i pierwsza publikacja GitHub Pages. Odbiór: potwierdzone wdrożenie i działający adres.
 - 2.4 Wzorce podstron — artykuł, źródło, obiekt, biografia, mapa i hasło. Odbiór: reprezentatywne wzorce bez fikcyjnych danych.

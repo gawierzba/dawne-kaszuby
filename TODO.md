@@ -2,10 +2,12 @@
 
 ## Następny krok — 2.1
 
-- [ ] Zaprojektować logotyp typograficzny, sprawdzić obsługę znaków historycznych i kaszubskich oraz licencje fontów.
-- [ ] Opracować układ strony głównej i paletę z uwzględnieniem kontrastu.
+- [x] Zaprojektować znak i logotyp typograficzny, wybrać systemowe stosy fontów.
+- [ ] Sprawdzić renderowanie znaków historycznych na urządzeniach.
+- [x] Opracować makietę i obliczyć kontrast podstawowych par kolorów.
+- [ ] Przegląd wizualny makiety na urządzeniach.
 - [ ] Wybrać możliwe autentyczne materiały wizualne; ustalić ich pochodzenie i prawa. Jeśli brak pewności, użyć typografii zamiast niezweryfikowanego zdjęcia.
-- [ ] Zaktualizować DESIGN.md po decyzjach.
+- [x] Zaktualizować DESIGN.md po decyzjach.
 
 ## Kolejne prace etapu 2
 
