@@ -1,5 +1,12 @@
 # Historia zmian
 
+## 2026-11-28 — 2.4.5 karta mapy Ramułta
+
+- Dodano DK-MAP-000001, dwa rekordy źródłowe i trzy odwołania dowodowe, metrykę mapy i krytykę danych autora.
+- Dodano zewnętrzne osadzenie oryginalnego JPEG (PDM według Commons), sterowanie powiększeniem, przewijanie, odsyłacz awaryjny i osobny CSS.
+- Nie udało się pobrać pliku ani zrzutu PDF; dokładne progi legendy i test renderowania otwarte. Nie digitalizowano granic. Próba otwarcia publicznego adresu strony przez narzędzie nie powiodła się.
+
+
 ## 2026-11-28 — 2.4.4 karta zabytku
 
 - Dodano DK-OBJ-000001 (MET/8237), osobny CSS, metrykę, wymiary, badania materiałowe, odnośniki do fotografii i cztery rekordy dowodowe.
