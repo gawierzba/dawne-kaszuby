@@ -24,7 +24,9 @@
 - [ ] Ustalić daty dzienne urodzenia i śmierci Lorentza na podstawie akt lub innych świadectw z epoki; pozyskać portret dobrej jakości z udokumentowanymi prawami.
 - [x] Opracować pierwszy artykuł o dawnym ubiorze (2.4.3).
 - [ ] Skolacjonować pozostałe strony rozdziału i niezależnie sprawdzić relacje Haken/Lorek/Ceynowa/kronika/Patock/Gołębiewski, w tym dostępne niemieckojęzyczne materiały.
-- [ ] Opracować kartę rzeczywistego zabytku odzieży z sygnaturą i udokumentowanymi prawami do zdjęcia (2.4.4); pozostałe wzorce 2.4.5–2.4.7.
+- [x] Opracować kartę rzeczywistego zabytku odzieży (2.4.4), MET/8237.
+- [ ] Uzyskać licencję i pliki zdjęć MET/8237 od muzeum; potwierdzić obrazy i podpisy w PDF. Na razie odnośniki zewnętrzne, bez kopii.
+- [ ] Opracować kartę mapy (2.4.5) i pozostałe wzorce 2.4.6–2.4.7.
 - [ ] Zaimplementować system przypisów, ID i statusów weryfikacji (2.5).
 - [ ] Przeprowadzić testy oraz potwierdzić działanie witryny (2.6).
 
