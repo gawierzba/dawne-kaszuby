@@ -41,3 +41,10 @@ Dodawać zweryfikowane wydanie, autora, datę, instytucję i sygnaturę, odnośn
 - DK-SRC-0005: Deutsche Biographie, *Lorentz, Friedrich (GND 131028782)*. [Dostęp](https://www.deutsche-biographie.de/131028782.html). Rekord normatywny; sprzeczne daty dzienne. Bez weryfikacji dokumentów stanu cywilnego.
 
 28.11.2026: sprawdzono biogram z 1934 r., s. XVII (PDF 14) oraz tablicę portretów (PDF 13) DK-SRC-0001. Portret bardzo słabo czytelny. Daty dzienne pozostają nierozstrzygnięte. Nie publikujemy portretów bez pewnego pochodzenia i praw.
+
+## DK-SRC-0006–0007 — dzieje odzieży i kostiumu
+
+- DK-SRC-0006: Edmund Kizik, *Konstruowanie przeszłości. Powstanie ludowego ubioru kaszubskiego w pierwszej połowie XX wieku*, 2021, Zapiski Historyczne, t. 86, z. 1, s. 111–146. [Opis/dostęp](https://doi.org/10.15762/ZH.2021.05). Konsultowano PDF projektu, zwłaszcza s. 130–132. Opracowanie krytyczne; nie reprodukujemy jego ilustracji.
+- DK-SRC-0007: Kamila Dombrowska, *Strój kaszubski. Geneza – przeobrażenia – współczesność*, 2023. [Opis/dostęp](https://salonksiazkimuzealnej.pl/fiszka/2475). Konsultowano polską część PDF projektu, s. 6–11. Odnośnik do opisu publikacji, nie do pełnego tekstu.
+
+28.11.2026: artykuł DK-ART-000001 odwołuje się do DK-SRC-0001, s. 29–39 i 159–160, oraz dwóch opracowań współczesnych. Wybrane fragmenty s. 31 i 34 sprawdzono wizualnie; pozostałe opisy oparto na roboczym odczycie. 12 rekordów DK-EVD-000001–000012; świadectwa pośrednie nie są niezależnie zweryfikowanymi pierwodrukami. Nie publikowano ilustracji bez weryfikacji praw.
