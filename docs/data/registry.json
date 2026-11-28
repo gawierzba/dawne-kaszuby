@@ -36,13 +36,93 @@
         11,
         12
       ]
+    },
+    {
+      "id": "DK-SRC-0002",
+      "title": "Friedrich Lorentz",
+      "authors": [
+        "Kazimierz Nitsch"
+      ],
+      "publicationYear": 1937,
+      "series": "Język Polski, XXII, s. 97–101",
+      "language": "pl",
+      "verification": "electronic-transcription-search-extract",
+      "access": "external",
+      "publicUrl": "https://kaszebi.rastko.net/?p=275",
+      "rights": "link-only",
+      "note": "Nekrolog; odczytano nagłówek i fragmenty indeksowanego tekstu, nie sprawdzono skanu pierwodruku."
+    },
+    {
+      "id": "DK-SRC-0003",
+      "title": "Friedrich Wilhelm Lorentz jako etnograf",
+      "authors": [
+        "Anna Kwaśniewska"
+      ],
+      "publicationYear": 2017,
+      "language": "pl",
+      "verification": "electronic-text-pp-1-3",
+      "access": "external",
+      "publicUrl": "https://repozytorium.bg.ug.edu.pl/docstore/download/UOG8c767548fc7c48688ea24191acade0c0/Kwasniewska_Anna_Friedrich_W_Lorentz_jako_etnograf_2017.pdf",
+      "rights": "link-only",
+      "note": "Opracowanie wtórne; odczyt tekstu wersji repozytoryjnej. Zrzuty PDF niedostępne."
+    },
+    {
+      "id": "DK-SRC-0004",
+      "title": "Dr. Friedrich Lorentz (1870 bis 1937)",
+      "authors": [
+        "Benno Pubanz"
+      ],
+      "publicationYear": 2017,
+      "series": "Jahrbuch Güstrow, s. 198–200",
+      "language": "de",
+      "verification": "electronic-text-pp-199-200",
+      "access": "external",
+      "publicUrl": "https://www.jahrbuch-guestrow.de/files/pdf/2017/Guestrow-JB-2017_Pubanz_Lorentz.pdf",
+      "rights": "link-only",
+      "note": "Opracowanie wtórne; odczyt tekstu. Zrzut PDF niedostępny."
+    },
+    {
+      "id": "DK-SRC-0005",
+      "title": "Lorentz, Friedrich (GND 131028782)",
+      "authors": [
+        "Deutsche Biographie"
+      ],
+      "publicationYear": null,
+      "language": "de",
+      "verification": "indexed-catalog-metadata",
+      "access": "external",
+      "publicUrl": "https://www.deutsche-biographie.de/131028782.html",
+      "rights": "link-only",
+      "note": "Rekord normatywny; sprzeczne daty dzienne. Bez weryfikacji dokumentów stanu cywilnego."
     }
   ],
   "evidence": [],
   "articles": [],
   "objects": [],
   "places": [],
-  "people": [],
+  "people": [
+    {
+      "id": "DK-PER-000001",
+      "name": "Friedrich Lorentz",
+      "dateRange": {
+        "fromYear": 1870,
+        "toYear": 1937
+      },
+      "birthPlace": "Güstrow",
+      "sourceIds": [
+        "DK-SRC-0001",
+        "DK-SRC-0002",
+        "DK-SRC-0003",
+        "DK-SRC-0004",
+        "DK-SRC-0005"
+      ],
+      "detailPath": "encyklopedia/friedrich-lorentz/",
+      "publicationStatus": "biography",
+      "dateUncertainty": "Pierwodruk 1934: 28 XII 1870; Nitsch: 28 XII 1870 – 29 III 1937; Deutsche Biographie: 18 XII 1870 – 27 IV 1937.",
+      "portraitStatus": "not-published; original scan poorly legible, rights and provenance of other portraits unverified",
+      "checkedOn": "2026-11-28"
+    }
+  ],
   "terms": [],
   "maps": []
 }
