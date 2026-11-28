@@ -25,7 +25,7 @@ Status: 28 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapi
 - 2.3 Strona główna — implementacja zapisana, pierwszy rekord RCIN z odnośnikiem. Użytkownik potwierdził uruchomienie Pages; niezależna kontrola HTTP pozostaje do wykonania. Odbiór: potwierdzone wdrożenie i działający adres.
 - 2.4 Wzorce podstron — artykuł, źródło, obiekt, biografia, mapa i hasło. Odbiór: reprezentatywne wzorce bez fikcyjnych danych.
   - 2.4.1 Karta publikacji 1934 — opracowanie i kod zapisane; skany lokalne i kontrola HTTP otwarte.
-  - 2.4.2 Biografia Friedrich Lorentz.
+  - 2.4.2 Biografia Friedrich Lorentz — karta i odnośniki zapisane; daty dzienne oraz portret wymagają dalszej kwerendy.
   - 2.4.3 Artykuł o dawnym ubiorze.
   - 2.4.4 Karta zabytku.
   - 2.4.5 Karta mapy.
