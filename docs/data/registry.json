@@ -13,16 +13,29 @@
       "publicationYear": 1934,
       "series": "Pamiętnik Instytutu Bałtyckiego, t. XVI",
       "language": "pl",
-      "verification": "metadata",
+      "verification": "title-pages-and-contents-compared",
       "access": "external-catalog-open",
       "publicUrl": "https://rcin.org.pl/is/dlibra/publication/6123/edition/4831?language=pl",
       "rights": "public-domain-as-labelled-by-RCIN",
-      "publicationStatus": "bibliographic-record",
+      "publicationStatus": "publication-card",
       "note": "Opis RCIN sprawdzony; katalog oznacza zasób jako otwarty i domenę publiczną. Odczyt konkretnych stron i prawa do poszczególnych ilustracji wymagają osobnej weryfikacji. Kopia robocza projektu nie jest publikowana.",
       "repository": "Biblioteka Instytutu Slawistyki PAN",
       "shelfmark": "26.30601",
       "externalId": "oai:rcin.org.pl:4831",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "detailPath": "biblioteka/kaszubi-kultura-ludowa-i-jezyk-1934/",
+      "checkedOn": "2026-11-28",
+      "checkedDigitalPages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
     }
   ],
   "evidence": [],
