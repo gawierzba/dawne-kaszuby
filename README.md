@@ -14,6 +14,8 @@ Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wiz
 
 [Pierwsza karta publikacji](docs/biblioteka/kaszubi-kultura-ludowa-i-jezyk-1934/index.html) — Kaszubi. Kultura ludowa i język (1934).
 
+[Pierwszy biogram](docs/encyklopedia/friedrich-lorentz/index.html) — Friedrich Lorentz (1870–1937).
+
 ## Makieta
 
 [Projekt strony głównej (HTML)](design/makieta-2-1.html) — prototyp, nie wdrożona witryna. Znak projektu: [SVG](design/znak.svg).
