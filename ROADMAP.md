@@ -1,6 +1,6 @@
 # Harmonogram rozwoju
 
-Status: 27 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapisujemy w CHANGELOG.md; nie zmieniamy numerów wstecz.
+Status: 28 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapisujemy w CHANGELOG.md; nie zmieniamy numerów wstecz.
 
 | Etap | Zakres | Status |
 | --- | --- | --- |
@@ -22,8 +22,15 @@ Status: 27 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapi
 - 2.0 Dokumentacja i organizacja — wykonano, dokumenty bazowe, rejestr ograniczeń, zasady pracy. Odbiór: siedem dokumentów bazowych zapisanych i odczytanych z repozytorium.
 - 2.1 Identyfikacja wizualna — makieta i znak zapisane; do przeglądu wizualnego i doboru materiałów, logotyp typograficzny, typografia, paleta, sposób opisu obiektów; wybór zweryfikowanych ilustracji. Odbiór: aktualny DESIGN.md i spójna makieta.
 - 2.2 Architektura serwisu — wykonano prototyp statyczny i mapę adresów; hierarchia działów, stabilne adresy, nawigacja, model metadanych. Odbiór: mapa serwisu i statycznie sprawdzone przejścia; testy w przeglądarce przy wdrożeniu.
-- 2.3 Strona główna — implementacja zapisana, pierwszy rekord RCIN z odnośnikiem. Aktywacja GitHub Pages i potwierdzenie publicznego adresu nadal otwarte. Odbiór: potwierdzone wdrożenie i działający adres.
+- 2.3 Strona główna — implementacja zapisana, pierwszy rekord RCIN z odnośnikiem. Użytkownik potwierdził uruchomienie Pages; niezależna kontrola HTTP pozostaje do wykonania. Odbiór: potwierdzone wdrożenie i działający adres.
 - 2.4 Wzorce podstron — artykuł, źródło, obiekt, biografia, mapa i hasło. Odbiór: reprezentatywne wzorce bez fikcyjnych danych.
+  - 2.4.1 Karta publikacji 1934 — opracowanie i kod zapisane; skany lokalne i kontrola HTTP otwarte.
+  - 2.4.2 Biografia Friedrich Lorentz.
+  - 2.4.3 Artykuł o dawnym ubiorze.
+  - 2.4.4 Karta zabytku.
+  - 2.4.5 Karta mapy.
+  - 2.4.6 Karta językowa.
+  - 2.4.7 Galeria źródłowa.
 - 2.5 System dokumentowania źródeł — przypisy, bibliografia, identyfikatory, oznaczenia rodzaju świadectwa i pewności. Odbiór: ścieżka od twierdzenia do konkretnej strony źródła.
 - 2.6 Testy i odbiór — sprawdzenie urządzeń mobilnych, klawiatury, czytelności, odnośników, SEO i zgodności z metodologią. Odbiór: zapis wyników i usterek.
 
