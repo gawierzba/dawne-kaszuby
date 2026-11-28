@@ -26,7 +26,9 @@
 - [ ] Skolacjonować pozostałe strony rozdziału i niezależnie sprawdzić relacje Haken/Lorek/Ceynowa/kronika/Patock/Gołębiewski, w tym dostępne niemieckojęzyczne materiały.
 - [x] Opracować kartę rzeczywistego zabytku odzieży (2.4.4), MET/8237.
 - [ ] Uzyskać licencję i pliki zdjęć MET/8237 od muzeum; potwierdzić obrazy i podpisy w PDF. Na razie odnośniki zewnętrzne, bez kopii.
-- [ ] Opracować kartę mapy (2.4.5) i pozostałe wzorce 2.4.6–2.4.7.
+- [x] Opracować kartę mapy Ramułta (2.4.5).
+- [ ] Pobrać i zweryfikować pełny obraz mapy, odczytać legendę i ustalić sygnaturę egzemplarza Polony; sprawdzić w przeglądarce zewnętrzny obraz i powiększanie. Obecnie brak lokalnej kopii.
+- [ ] Opracować kartę językową (2.4.6) i galerię źródłową (2.4.7).
 - [ ] Zaimplementować system przypisów, ID i statusów weryfikacji (2.5).
 - [ ] Przeprowadzić testy oraz potwierdzić działanie witryny (2.6).
 
