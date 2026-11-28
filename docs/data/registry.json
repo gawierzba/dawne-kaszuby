@@ -126,6 +126,36 @@
       "publicUrl": "https://salonksiazkimuzealnej.pl/fiszka/2475",
       "rights": "link-only",
       "note": "Konsultowano polską część PDF projektu, s. 6–11. Odnośnik do opisu publikacji, nie do pełnego tekstu."
+    },
+    {
+      "id": "DK-SRC-0008",
+      "title": "Od sztuki sakralnej, przez warstwy elitarne, po sztukę ludową, czyli różki diabejskie w zbiorach muzealnych. Analiza tematu na przykładzie kobiecego czepca kaszubskiego MET/8237",
+      "authors": [
+        "Dominika Popiołek"
+      ],
+      "publicationYear": 2025,
+      "publicationPlace": "Toruń",
+      "series": "Materiały Muzeum Etnograficznego w Toruniu, nr 6, s. 123–150",
+      "language": "pl",
+      "verification": "selected-electronic-text-pages-reviewed; PDF screenshot unavailable",
+      "access": "external",
+      "publicUrl": "https://etnomuzeum.pl/wp-content/uploads/2026/02/Materialy-MET-2025-.pdf",
+      "rights": "link-only",
+      "note": "Dokumentacja konserwatorska; wykorzystano szczególnie s. 124, 133–139 i 150. Próba pobrania obrazu strony PDF nie powiodła się. Nie reprodukujemy fotografii ani rycin."
+    },
+    {
+      "id": "DK-SRC-0009",
+      "title": "Czepiec kaszubski: małe dzieło sztuki, wielka historia",
+      "authors": [
+        "Muzeum Etnograficzne w Toruniu"
+      ],
+      "publicationYear": 2026,
+      "language": "pl",
+      "verification": "indexed-institutional-text",
+      "access": "external",
+      "publicUrl": "https://etnomuzeum.pl/aktualnosci/czepiec-kaszubski-male-dzielo-sztuki-wielka-historia/",
+      "rights": "link-only; no verified reuse licence",
+      "note": "Opis muzealny i dokumentacja fotograficzna Dominiki Popiołek; tekst dostępny w indeksie wyszukiwarki, ponowne otwarcie strony nie powiodło się. Nie jest niezależnym potwierdzeniem badań tej samej konserwatorki."
     }
   ],
   "evidence": [
@@ -296,6 +326,61 @@
       "note": "Hipoteza autorstwa, nie ustalony fakt.",
       "originalText": null,
       "translation": null
+    },
+    {
+      "id": "DK-EVD-000013",
+      "sourceId": "DK-SRC-0008",
+      "printedPage": "134–135",
+      "claim": "Czepiec MET/8237: dwie części z ciemnobrązowego aksamitu; denko 16,5 × 15 cm; otok 45 × 12 cm.",
+      "witnessType": "dokumentacja materialna i konserwatorska",
+      "observationPlace": "Muzeum Etnograficzne w Toruniu",
+      "observationDate": "badania opublikowane 2025",
+      "digitalPage": null,
+      "originalText": null,
+      "translation": null,
+      "verification": "odczyt tekstu publikacji cyfrowej; zrzut PDF niedostępny"
+    },
+    {
+      "id": "DK-EVD-000014",
+      "sourceId": "DK-SRC-0008",
+      "printedPage": "136–137",
+      "claim": "Badania XRF wykazały srebro i powierzchniowe pozłocenie oplotów nici; papier ze znakiem Zuckau pochodzi według autorki z żukowskiej papierni, z lat 1772–1862.",
+      "witnessType": "badania materiałowe i interpretacja filigranu",
+      "observationPlace": "Toruń; proweniencja papieru: Żukowo",
+      "observationDate": "badanie XRF 2022 (ryc. 11); publikacja 2025",
+      "note": "Przedział dotyczy papieru, nie ścisłej daty wykonania całego czepca.",
+      "digitalPage": null,
+      "originalText": null,
+      "translation": null,
+      "verification": "odczyt tekstu publikacji cyfrowej; zrzut PDF niedostępny"
+    },
+    {
+      "id": "DK-EVD-000015",
+      "sourceId": "DK-SRC-0008",
+      "printedPage": "139, 150",
+      "claim": "Zakup do muzeum w 1965 r. z powiatu chojnickiego. Dokładna proweniencja i tożsamość właścicielek pozostają nieustalone.",
+      "witnessType": "dokumentacja kolekcji",
+      "observationPlace": "powiat chojnicki; Toruń",
+      "observationDate": "1965; publikacja 2025",
+      "note": "Miejsce pozyskania nie jest dowodem miejsca wykonania.",
+      "digitalPage": null,
+      "originalText": null,
+      "translation": null,
+      "verification": "odczyt tekstu publikacji cyfrowej; zrzut PDF niedostępny"
+    },
+    {
+      "id": "DK-EVD-000016",
+      "sourceId": "DK-SRC-0009",
+      "printedPage": null,
+      "claim": "Prace konserwatorskie rozpoczęto w 2017 r.; zabezpieczano warstwy tekstylne, hafty i rekonstruowano uszkodzone części.",
+      "witnessType": "informacja instytucji przechowującej obiekt",
+      "observationPlace": "Toruń",
+      "observationDate": "2017 i kolejne lata",
+      "note": "Opis muzealny w indeksie; fotografie niekopiowane.",
+      "digitalPage": null,
+      "originalText": null,
+      "translation": null,
+      "verification": "odczyt indeksowanej treści muzealnej"
     }
   ],
   "articles": [
@@ -329,7 +414,52 @@
       "note": "Pierwsze opracowanie, nie kompletna monografia; większość stron wykorzystana z roboczego odczytu, wybrane fragmenty s. 31 i 34 porównano ze skanem. Brak zweryfikowanej ilustracji odzieży."
     }
   ],
-  "objects": [],
+  "objects": [
+    {
+      "id": "DK-OBJ-000001",
+      "title": "Czepiec kaszubski – złotogłowie",
+      "inventoryNumber": "MET/8237",
+      "institution": "Muzeum Etnograficzne im. Marii Znamierowskiej-Prüfferowej w Toruniu",
+      "date": "XVIII/XIX w. – datowanie proponowane w opracowaniu konserwatorskim",
+      "dateUncertainty": "Papier datowany 1772–1862; data wykonania całego obiektu nieustalona.",
+      "provenance": "Pozyskany w powiecie chojnickim w 1965 r.; miejsce wykonania nieustalone.",
+      "creator": null,
+      "dimensions": {
+        "denkoCm": [
+          16.5,
+          15
+        ],
+        "otokCm": [
+          45,
+          12
+        ]
+      },
+      "materials": [
+        "ciemno-brązowy aksamit",
+        "nici z pozłacanego srebra",
+        "papier czerpany",
+        "włókno roślinne",
+        "lniana podszewka",
+        "pasmanteria"
+      ],
+      "sourceIds": [
+        "DK-SRC-0008",
+        "DK-SRC-0009"
+      ],
+      "evidenceIds": [
+        "DK-EVD-000013",
+        "DK-EVD-000014",
+        "DK-EVD-000015",
+        "DK-EVD-000016"
+      ],
+      "detailPath": "galeria/czepiec-kaszubski-met-8237/",
+      "rights": "Fotografie: brak zweryfikowanej licencji do ponownej publikacji; odnośniki do muzeum i publikacji.",
+      "imageStatus": "external-source-link-only",
+      "placeIds": [],
+      "checkedOn": "2026-11-28",
+      "publicationStatus": "object-card"
+    }
+  ],
   "places": [],
   "people": [
     {
