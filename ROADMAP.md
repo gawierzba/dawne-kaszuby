@@ -28,7 +28,7 @@ Status: 28 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapi
   - 2.4.2 Biografia Friedrich Lorentz — karta i odnośniki zapisane; daty dzienne oraz portret wymagają dalszej kwerendy.
   - 2.4.3 Artykuł o dawnym ubiorze — pierwsze opracowanie i rejestr 12 świadectw zapisane; dalsza kolacja, ikonografia i testy HTTP otwarte.
   - 2.4.4 Karta zabytku — MET/8237: metryka, wyniki badań, odnośniki do fotografii i rejestr dowodowy; lokalne fotografie i testy wizualne otwarte.
-  - 2.4.5 Karta mapy.
+  - 2.4.5 Karta mapy — Ramułt 1899, metryka, objaśnienia, zewnętrzna reprodukcja PDM i kod powiększania zapisane; pełna legenda i test przeglądarkowy otwarte.
   - 2.4.6 Karta językowa.
   - 2.4.7 Galeria źródłowa.
 - 2.5 System dokumentowania źródeł — przypisy, bibliografia, identyfikatory, oznaczenia rodzaju świadectwa i pewności. Odbiór: ścieżka od twierdzenia do konkretnej strony źródła.
