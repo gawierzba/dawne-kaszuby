@@ -22,7 +22,9 @@
 - [ ] Uzyskać plik reprodukcji karty tytułowej do publikacji i udokumentować prawa; odczyt obrazu w projekcie potwierdzony, brak eksportu pikseli przez dostępny interfejs.
 - [x] Opracować biografię Lorentza (2.4.2).
 - [ ] Ustalić daty dzienne urodzenia i śmierci Lorentza na podstawie akt lub innych świadectw z epoki; pozyskać portret dobrej jakości z udokumentowanymi prawami.
-- [ ] Opracować artykuł o dawnym ubiorze (2.4.3) i pozostałe wzorce (2.4.4–2.4.7).
+- [x] Opracować pierwszy artykuł o dawnym ubiorze (2.4.3).
+- [ ] Skolacjonować pozostałe strony rozdziału i niezależnie sprawdzić relacje Haken/Lorek/Ceynowa/kronika/Patock/Gołębiewski, w tym dostępne niemieckojęzyczne materiały.
+- [ ] Opracować kartę rzeczywistego zabytku odzieży z sygnaturą i udokumentowanymi prawami do zdjęcia (2.4.4); pozostałe wzorce 2.4.5–2.4.7.
 - [ ] Zaimplementować system przypisów, ID i statusów weryfikacji (2.5).
 - [ ] Przeprowadzić testy oraz potwierdzić działanie witryny (2.6).
 
