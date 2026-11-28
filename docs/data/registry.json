@@ -156,6 +156,38 @@
       "publicUrl": "https://etnomuzeum.pl/aktualnosci/czepiec-kaszubski-male-dzielo-sztuki-wielka-historia/",
       "rights": "link-only; no verified reuse licence",
       "note": "Opis muzealny i dokumentacja fotograficzna Dominiki Popiołek; tekst dostępny w indeksie wyszukiwarki, ponowne otwarcie strony nie powiodło się. Nie jest niezależnym potwierdzeniem badań tej samej konserwatorki."
+    },
+    {
+      "id": "DK-SRC-0010",
+      "title": "Statystyka ludności kaszubskiej",
+      "authors": [
+        "Stefan Ramułt"
+      ],
+      "publicationYear": 1899,
+      "publicationPlace": "Kraków",
+      "publisher": "Akademia Umiejętności",
+      "language": "pl",
+      "verification": "digital-text-reviewed; PDF screenshot unavailable",
+      "publicUrl": "https://bc.radom.pl/dlibra/publication/47796/edition/46348/statystyka-ludnosci-kaszubskiej-ramult-stefan-1859-1913",
+      "access": "external",
+      "rights": "public-domain-original",
+      "note": "Tekst cyfrowy: karta tytułowa, przedmowa s. 8–10, objaśnienia s. 246–247; próba zrzutu PDF nieudana. Egzemplarz Biblioteki Pedagogicznej w Radomiu, nr inw. K-41960.",
+      "digitalTextUrl": "https://x-box-dimensions.bc.radom.pl/Content/46348/41960-Ramult-Statystyka%20ludnosci.pdf"
+    },
+    {
+      "id": "DK-SRC-0011",
+      "title": "Mapa etnograficzna Kaszub",
+      "authors": [
+        "Stefan Ramułt"
+      ],
+      "publicationYear": 1899,
+      "language": "pl",
+      "publicUrl": "https://commons.wikimedia.org/wiki/File:Stefan_Ramu%C5%82t,_Mapa_etnograficzna_Kaszub,_1899.jpg",
+      "access": "external",
+      "rights": "Public Domain Mark 1.0 per Wikimedia Commons",
+      "verification": "catalog-and-preview-reviewed",
+      "note": "Załącznik do DK-SRC-0010; reprodukcja Commons według opisu z Polony. Oryginał pliku 1904 × 2334 px, 2,64 MB. Pełnej legendy nie odczytano; bez niezależnej kontroli pełnego pliku i sygnatury egzemplarza Polony.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Stefan_Ramu%C5%82t%2C_Mapa_etnograficzna_Kaszub%2C_1899.jpg"
     }
   ],
   "evidence": [
@@ -381,6 +413,48 @@
       "originalText": null,
       "translation": null,
       "verification": "odczyt indeksowanej treści muzealnej"
+    },
+    {
+      "id": "DK-EVD-000017",
+      "sourceId": "DK-SRC-0010",
+      "printedPage": "9–10",
+      "claim": "Ramułt przyjął 31 grudnia 1892 r. jako datę odniesienia danych; część informacji wymagała ujednolicenia.",
+      "witnessType": "autorski opis metody",
+      "observationDate": "31.12.1892 — data odniesienia, nie data wszystkich danych",
+      "note": "Nie jest to jednolity spis wykonany tego dnia.",
+      "observationPlace": "jedenaście powiatów Prus Zachodnich i prowincji Pomorze",
+      "digitalPage": null,
+      "originalText": null,
+      "translation": null,
+      "verification": "odczyt tekstu cyfrowego; zrzut PDF niedostępny"
+    },
+    {
+      "id": "DK-EVD-000018",
+      "sourceId": "DK-SRC-0010",
+      "printedPage": "246–247",
+      "claim": "Mapa uwzględnia jedenaście powiatów; stosunki językowe wyrażono czterema odcieniami czerwieni. Małe osady mogły zniknąć w otoczeniu z powodu skali.",
+      "witnessType": "autorskie objaśnienie kartograficzne",
+      "observationDate": "wydanie 1899",
+      "note": "Nie digitalizowano granic ani nie odczytano dokładnych progów legendy.",
+      "observationPlace": "jedenaście powiatów Prus Zachodnich i prowincji Pomorze",
+      "digitalPage": null,
+      "originalText": null,
+      "translation": null,
+      "verification": "odczyt tekstu cyfrowego; zrzut PDF niedostępny"
+    },
+    {
+      "id": "DK-EVD-000019",
+      "sourceId": "DK-SRC-0010",
+      "printedPage": "246–247",
+      "claim": "Ramułt przyznał, że na wschodnich obrzeżach badanego obszaru nie wszędzie dysponował pewnymi informacjami i miejscami mógł zaniżyć udział ludności kaszubskiej.",
+      "witnessType": "autorska krytyka własnych danych",
+      "observationDate": "wydanie 1899",
+      "note": "Dotyczy zwłaszcza części powiatów gdańskiego górskiego, kościerskiego i chojnickiego.",
+      "observationPlace": "jedenaście powiatów Prus Zachodnich i prowincji Pomorze",
+      "digitalPage": null,
+      "originalText": null,
+      "translation": null,
+      "verification": "odczyt tekstu cyfrowego; zrzut PDF niedostępny"
     }
   ],
   "articles": [
@@ -485,5 +559,33 @@
     }
   ],
   "terms": [],
-  "maps": []
+  "maps": [
+    {
+      "id": "DK-MAP-000001",
+      "title": "Mapa etnograficzna Kaszub",
+      "creator": "Stefan Ramułt",
+      "publicationYear": 1899,
+      "dateRange": {
+        "referenceDate": "1892-12-31",
+        "publicationYear": 1899
+      },
+      "sourceIds": [
+        "DK-SRC-0010",
+        "DK-SRC-0011"
+      ],
+      "evidenceIds": [
+        "DK-EVD-000017",
+        "DK-EVD-000018",
+        "DK-EVD-000019"
+      ],
+      "detailPath": "atlas/mapa-etnograficzna-ramulta-1899/",
+      "rights": "Public Domain Mark 1.0 według Commons",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Stefan_Ramu%C5%82t%2C_Mapa_etnograficzna_Kaszub%2C_1899.jpg",
+      "imageStatus": "external-original-url; not downloaded or browser-tested",
+      "geometry": null,
+      "geometryUncertainty": "Mapa uogólniona, luki w danych, bez georeferencji i wektoryzacji; brak ustalonych progów legendy.",
+      "checkedOn": "2026-11-28",
+      "publicationStatus": "map-card"
+    }
+  ]
 }
