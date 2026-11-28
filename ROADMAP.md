@@ -26,7 +26,7 @@ Status: 28 listopada 2026 r. Numeracja etapów jest trwała. Zmiany zakresu zapi
 - 2.4 Wzorce podstron — artykuł, źródło, obiekt, biografia, mapa i hasło. Odbiór: reprezentatywne wzorce bez fikcyjnych danych.
   - 2.4.1 Karta publikacji 1934 — opracowanie i kod zapisane; skany lokalne i kontrola HTTP otwarte.
   - 2.4.2 Biografia Friedrich Lorentz — karta i odnośniki zapisane; daty dzienne oraz portret wymagają dalszej kwerendy.
-  - 2.4.3 Artykuł o dawnym ubiorze.
+  - 2.4.3 Artykuł o dawnym ubiorze — pierwsze opracowanie i rejestr 12 świadectw zapisane; dalsza kolacja, ikonografia i testy HTTP otwarte.
   - 2.4.4 Karta zabytku.
   - 2.4.5 Karta mapy.
   - 2.4.6 Karta językowa.
