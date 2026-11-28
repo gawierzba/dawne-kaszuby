@@ -70,8 +70,8 @@
       "title": "Atlas historyczny",
       "group": "archiwum",
       "stage": 10,
-      "status": "planned",
-      "description": "Miejscowości, mapy, zasięgi gwar i granice historyczne."
+      "status": "in-progress",
+      "description": "Historyczne mapy: pierwsza karta mapy Stefana Ramułta z 1899 r."
     },
     {
       "slug": "galeria",
