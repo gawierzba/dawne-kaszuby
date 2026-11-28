@@ -1,5 +1,13 @@
 # Historia zmian
 
+## 2026-11-28 — 2.4.3 pierwszy artykuł historyczny
+
+- Dodano DK-ART-000001, oddzielny CSS, porównanie relacji regionalnych i krytykę rekonstrukcji XX-wiecznych.
+- Dodano 12 odwołań dowodowych DK-EVD-000001–000012 oraz DK-SRC-0006–0007; wyraźnie oznaczono zakres weryfikacji i pośredniość świadectw.
+- Dział Dawny ubiór zawiera odnośnik do artykułu. Geometryczna dekoracja i umowne próbki barw nie są reprodukcjami ani rekonstrukcjami. Fotografie i ryciny pozostają otwarte.
+- Testy HTTP i renderowania pozostają do wykonania.
+
+
 ## 2026-11-28 — 2.4.2 biografia Friedricha Lorentza
 
 - Dodano kartę biograficzną DK-PER-000001, oddzielny CSS, wybraną bibliografię, przypisy i porównanie rozbieżnych dat dziennych.
