@@ -49,3 +49,7 @@ Prototyp nawigacji znajduje się w docs/, z osobnym CSS i znakiem. Zachowano mak
 ## Etap 2.3 — strona główna
 
 Makieta 2.1 stała się podstawą strony głównej w docs/index.html. Dodano powiązania z istniejącymi działami, biblioteką i archiwum. Plansza tytułowa jest kompozycją typograficzną, nie skanem okładki. Dodano odnośnik do katalogu RCIN; nie publikujemy reprodukcji bez kontroli pochodzenia i praw. Aktywacja Pages oraz testy przeglądarkowe pozostają otwarte.
+
+## Wzorzec karty publikacji 2.4.1
+
+Dwukolumnowe otwarcie, pas metadanych, boczny spis sekcji, numerowane części i przypisy z odnośnikami; na telefonie jedna kolumna. Osobny CSS publication.css. Plansza typograficzna jawnie nie jest reprodukcją; lokalne skany pozostają otwarte.
