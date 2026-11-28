@@ -20,7 +20,9 @@
 - [ ] Niezależnie potwierdzić HTTP i renderowanie nowych podstron.
 - [x] Opracować i zapisać kartę publikacji 1934 (2.4.1).
 - [ ] Uzyskać plik reprodukcji karty tytułowej do publikacji i udokumentować prawa; odczyt obrazu w projekcie potwierdzony, brak eksportu pikseli przez dostępny interfejs.
-- [ ] Opracować biografię Lorentza (2.4.2) i pozostałe wzorce (2.4.3–2.4.7).
+- [x] Opracować biografię Lorentza (2.4.2).
+- [ ] Ustalić daty dzienne urodzenia i śmierci Lorentza na podstawie akt lub innych świadectw z epoki; pozyskać portret dobrej jakości z udokumentowanymi prawami.
+- [ ] Opracować artykuł o dawnym ubiorze (2.4.3) i pozostałe wzorce (2.4.4–2.4.7).
 - [ ] Zaimplementować system przypisów, ID i statusów weryfikacji (2.5).
 - [ ] Przeprowadzić testy oraz potwierdzić działanie witryny (2.6).
 
