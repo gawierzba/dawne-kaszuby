@@ -20,6 +20,8 @@ Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wiz
 
 [Pierwszy zabytek](docs/galeria/czepiec-kaszubski-met-8237/index.html) — Czepiec kaszubski MET/8237.
 
+[Pierwsza mapa historyczna](docs/atlas/mapa-etnograficzna-ramulta-1899/index.html) — Stefan Ramułt, 1899.
+
 ## Makieta
 
 [Projekt strony głównej (HTML)](design/makieta-2-1.html) — prototyp, nie wdrożona witryna. Znak projektu: [SVG](design/znak.svg).
