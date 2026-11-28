@@ -1,5 +1,13 @@
 # Historia zmian
 
+## 2026-11-28 — 2.4.2 biografia Friedricha Lorentza
+
+- Dodano kartę biograficzną DK-PER-000001, oddzielny CSS, wybraną bibliografię, przypisy i porównanie rozbieżnych dat dziennych.
+- Dodano źródła DK-SRC-0002–0005 oraz powiązania z kartą publikacji i encyklopedią.
+- Sprawdzono pierwodruk s. XVII; tablica portretowa w dostępnej kopii jest bardzo słabo czytelna. Nie opublikowano portretu. Zamiast niego użyto jawnie oznaczonego cytatu typograficznego.
+- Nie zweryfikowano akt stanu cywilnego; kontrola nowego wdrożenia i przegląd wizualny pozostają otwarte.
+
+
 ## 2026-11-28 — 2.4.1 karta publikacji
 
 - Dodano kartę publikacji DK-SRC-0001 z opisem układu tomu, kontekstem, odsyłaczami do oryginału i przypisami do sprawdzonych stron.
