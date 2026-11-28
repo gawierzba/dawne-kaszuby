@@ -16,8 +16,11 @@
 - [ ] Przy wdrożeniu przetestować nawigację w przeglądarce i uaktualnić statusy indeksowania.
 - [x] Zbudować stronę główną na podstawie makiety (2.3).
 - [x] Uzupełnić pierwszy rekord bibliograficzny o publiczny opis RCIN.
-- [ ] Aktywować GitHub Pages (main /docs) w ustawieniach repozytorium i potwierdzić działanie witryny. Dostępne narzędzia GitHub nie udostępniają zmiany konfiguracji Pages.
-- [ ] Opracować wzorce podstron (2.4).
+- [x] Aktywacja Pages — użytkownik potwierdził, że strona działa.
+- [ ] Niezależnie potwierdzić HTTP i renderowanie nowych podstron.
+- [x] Opracować i zapisać kartę publikacji 1934 (2.4.1).
+- [ ] Uzyskać plik reprodukcji karty tytułowej do publikacji i udokumentować prawa; odczyt obrazu w projekcie potwierdzony, brak eksportu pikseli przez dostępny interfejs.
+- [ ] Opracować biografię Lorentza (2.4.2) i pozostałe wzorce (2.4.3–2.4.7).
 - [ ] Zaimplementować system przypisów, ID i statusów weryfikacji (2.5).
 - [ ] Przeprowadzić testy oraz potwierdzić działanie witryny (2.6).
 
