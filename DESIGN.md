@@ -57,3 +57,7 @@ Dwukolumnowe otwarcie, pas metadanych, boczny spis sekcji, numerowane części i
 ## Wzorzec biografii 2.4.2
 
 Układ redakcyjny z pasem faktów, chronologicznym wykazem prac, boczną nawigacją i osobnym porównaniem sprzecznych świadectw. CSS biography.css. Cytat typograficzny jest oznaczony jako cytat, a nie reprodukcja portretu. Dostosowanie do telefonu przez jedną kolumnę; testy wizualne pozostają otwarte.
+
+## Wzorzec artykułu o odzieży 2.4.3
+
+Kompozycja redakcyjna z osobnym CSS clothing.css, zestawieniem regionów, umownymi próbkami barw, bocznym spisem treści i aparatem dowodowym. Geometryczna dekoracja nie przedstawia historycznego haftu. Nie publikujemy niezweryfikowanej ikonografii. Na telefonie układ jednokolumnowy.
