@@ -61,3 +61,7 @@ Układ redakcyjny z pasem faktów, chronologicznym wykazem prac, boczną nawigac
 ## Wzorzec artykułu o odzieży 2.4.3
 
 Kompozycja redakcyjna z osobnym CSS clothing.css, zestawieniem regionów, umownymi próbkami barw, bocznym spisem treści i aparatem dowodowym. Geometryczna dekoracja nie przedstawia historycznego haftu. Nie publikujemy niezweryfikowanej ikonografii. Na telefonie układ jednokolumnowy.
+
+## Wzorzec karty zabytku 2.4.4
+
+Ciemna kompozycja muzealna, tablica metrykalna, pas kluczowych faktów, wymiary, schemat składników, wyniki badań i odnośniki do dokumentacji. Osobny CSS object.css; jednokolumnowa wersja mobilna. Bez imitacji zdjęcia; po pozyskaniu uprawnionych fotografii dodać sekcję oglądania detali.
