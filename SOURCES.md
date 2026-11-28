@@ -48,3 +48,10 @@ Dodawać zweryfikowane wydanie, autora, datę, instytucję i sygnaturę, odnośn
 - DK-SRC-0007: Kamila Dombrowska, *Strój kaszubski. Geneza – przeobrażenia – współczesność*, 2023. [Opis/dostęp](https://salonksiazkimuzealnej.pl/fiszka/2475). Konsultowano polską część PDF projektu, s. 6–11. Odnośnik do opisu publikacji, nie do pełnego tekstu.
 
 28.11.2026: artykuł DK-ART-000001 odwołuje się do DK-SRC-0001, s. 29–39 i 159–160, oraz dwóch opracowań współczesnych. Wybrane fragmenty s. 31 i 34 sprawdzono wizualnie; pozostałe opisy oparto na roboczym odczycie. 12 rekordów DK-EVD-000001–000012; świadectwa pośrednie nie są niezależnie zweryfikowanymi pierwodrukami. Nie publikowano ilustracji bez weryfikacji praw.
+
+## DK-SRC-0008–0009 — czepiec MET/8237
+
+- DK-SRC-0008: Dominika Popiołek, *Od sztuki sakralnej, przez warstwy elitarne, po sztukę ludową, czyli różki diabejskie w zbiorach muzealnych. Analiza tematu na przykładzie kobiecego czepca kaszubskiego MET/8237*, „Materiały Muzeum Etnograficznego w Toruniu”, nr 6, Toruń 2025, s. 123–150. [PDF](https://etnomuzeum.pl/wp-content/uploads/2026/02/Materialy-MET-2025-.pdf). Wykorzystano tekst szczególnie s. 124, 133–139 i 150; zrzut PDF niedostępny.
+- DK-SRC-0009: Muzeum Etnograficzne w Toruniu, *Czepiec kaszubski: małe dzieło sztuki, wielka historia*, 2026. [Opis muzealny](https://etnomuzeum.pl/aktualnosci/czepiec-kaszubski-male-dzielo-sztuki-wielka-historia/). Tekst dostępny w indeksie wyszukiwarki; ponowne otwarcie strony nie powiodło się. Nie jest niezależnym potwierdzeniem badań tej samej konserwatorki.
+
+Karta DK-OBJ-000001, świadectwa DK-EVD-000013–000016. Datowanie papieru nie jest zamkniętym przedziałem wykonania czepca. Nie ustalono warsztatu i właścicielek. Fotografie tylko przez odnośniki do źródła; brak zweryfikowanej licencji ponownego wykorzystania.
