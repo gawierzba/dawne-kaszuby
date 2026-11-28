@@ -55,3 +55,10 @@ Dodawać zweryfikowane wydanie, autora, datę, instytucję i sygnaturę, odnośn
 - DK-SRC-0009: Muzeum Etnograficzne w Toruniu, *Czepiec kaszubski: małe dzieło sztuki, wielka historia*, 2026. [Opis muzealny](https://etnomuzeum.pl/aktualnosci/czepiec-kaszubski-male-dzielo-sztuki-wielka-historia/). Tekst dostępny w indeksie wyszukiwarki; ponowne otwarcie strony nie powiodło się. Nie jest niezależnym potwierdzeniem badań tej samej konserwatorki.
 
 Karta DK-OBJ-000001, świadectwa DK-EVD-000013–000016. Datowanie papieru nie jest zamkniętym przedziałem wykonania czepca. Nie ustalono warsztatu i właścicielek. Fotografie tylko przez odnośniki do źródła; brak zweryfikowanej licencji ponownego wykorzystania.
+
+## DK-SRC-0010–0011 — Stefan Ramułt, 1899
+
+- DK-SRC-0010: Stefan Ramułt, *Statystyka ludności kaszubskiej*, Kraków 1899, Akademia Umiejętności. [Katalog](https://bc.radom.pl/dlibra/publication/47796/edition/46348/statystyka-ludnosci-kaszubskiej-ramult-stefan-1859-1913) · [PDF](https://x-box-dimensions.bc.radom.pl/Content/46348/41960-Ramult-Statystyka%20ludnosci.pdf). Egzemplarz Biblioteki Pedagogicznej w Radomiu, nr inw. K-41960. Tekst s. 9–10, 246–247 oraz karta tytułowa; zrzut PDF niedostępny.
+- DK-SRC-0011: Stefan Ramułt, *Mapa etnograficzna Kaszub*, załącznik do tego tomu. [Karta reprodukcji](https://commons.wikimedia.org/wiki/File:Stefan_Ramu%C5%82t,_Mapa_etnograficzna_Kaszub,_1899.jpg), Public Domain Mark 1.0; według opisu z Polony. Podgląd i metadane sprawdzone, pełny obraz niedostępny do pobrania. Plik na serwerze zewnętrznym; brak weryfikacji dokładnych progów legendy.
+
+DK-MAP-000001, DK-EVD-000017–000019. Mapa nie jest niezależnym źródłem wobec statystyki autora. Nie utożsamiać granic językowych z granicami państwowymi ani współczesnymi. Bez wektoryzacji i georeferencji.
