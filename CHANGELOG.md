@@ -1,5 +1,13 @@
 # Historia zmian
 
+## 2026-11-28 — 2.4.4 karta zabytku
+
+- Dodano DK-OBJ-000001 (MET/8237), osobny CSS, metrykę, wymiary, badania materiałowe, odnośniki do fotografii i cztery rekordy dowodowe.
+- Połączono kartę z galerią, działem odzieży i artykułem. Dodano źródła DK-SRC-0008–0009.
+- Fotografie pozostają na stronach muzeum i w publikacji; brak potwierdzonej licencji i zrzutów PDF. Nie wykonano rekonstrukcji ani nie przesłano reprodukcji.
+- Kontrola wdrożenia i renderowania pozostaje otwarta.
+
+
 ## 2026-11-28 — 2.4.3 pierwszy artykuł historyczny
 
 - Dodano DK-ART-000001, oddzielny CSS, porównanie relacji regionalnych i krytykę rekonstrukcji XX-wiecznych.
