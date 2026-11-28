@@ -65,3 +65,7 @@ Kompozycja redakcyjna z osobnym CSS clothing.css, zestawieniem regionów, umowny
 ## Wzorzec karty zabytku 2.4.4
 
 Ciemna kompozycja muzealna, tablica metrykalna, pas kluczowych faktów, wymiary, schemat składników, wyniki badań i odnośniki do dokumentacji. Osobny CSS object.css; jednokolumnowa wersja mobilna. Bez imitacji zdjęcia; po pozyskaniu uprawnionych fotografii dodać sekcję oglądania detali.
+
+## Wzorzec karty mapy 2.4.5
+
+Morski nagłówek, rozróżnienie daty danych i wydania, pełnoszeroki panel rastra z przyciskami powiększania, przewijaniem oraz linkiem awaryjnym. Oryginalny raster zewnętrzny, bez georeferencji. CSS historical-map.css, JS historical-map.js. Tekstowy opis ograniczeń i źródeł; testy wizualne otwarte.
