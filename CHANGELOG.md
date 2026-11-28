@@ -1,5 +1,13 @@
 # Historia zmian
 
+## 2026-11-28 — 2.4.1 karta publikacji
+
+- Dodano kartę publikacji DK-SRC-0001 z opisem układu tomu, kontekstem, odsyłaczami do oryginału i przypisami do sprawdzonych stron.
+- Powiązano kartę z biblioteką i rejestrem źródeł. Dodano oddzielny responsywny CSS.
+- Obejrzano skany w projekcie, ale nie wyeksportowano ich do repozytorium; zastosowano oznaczoną kompozycję typograficzną. Prawa do poszczególnych rycin pozostają otwarte.
+- Użytkownik potwierdził aktywację Pages; kontrola nowego wdrożenia pozostaje otwarta.
+
+
 ## 2026-11-27 — etap 2.3 (implementacja)
 
 - Połączono makietę 2.1 z architekturą 2.2 i zapisano docelową stronę główną.
