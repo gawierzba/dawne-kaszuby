@@ -8,7 +8,11 @@ Badamy przede wszystkim kulturę sprzed współczesnej instytucjonalizacji i sta
 
 ## Stan projektu
 
-Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wizualny i strona główna, dokumentacja (2.0) zakończona, makieta identyfikacji (2.1) zapisana do przeglądu, architektura (2.2) z prototypem nawigacji przygotowana. Strona główna (2.3) jest zapisana w docs/index.html i gotowa do włączenia GitHub Pages; publiczne wdrożenie niepotwierdzone.
+Etap 1: fundament źródłowy, wykonany w zakresie roboczym. Etap 2: projekt wizualny i strona główna, dokumentacja (2.0) zakończona, makieta identyfikacji (2.1) zapisana do przeglądu, architektura (2.2) z prototypem nawigacji przygotowana. Strona główna (2.3) jest zapisana w docs/index.html i gotowa do włączenia GitHub Pages; użytkownik potwierdził uruchomienie Pages. Karta publikacji (2.4.1) zapisana w repozytorium; kontrola nowego wdrożenia otwarta.
+
+## Biblioteka
+
+[Pierwsza karta publikacji](docs/biblioteka/kaszubi-kultura-ludowa-i-jezyk-1934/index.html) — Kaszubi. Kultura ludowa i język (1934).
 
 ## Makieta
 
