@@ -78,8 +78,8 @@
       "title": "Galeria historyczna",
       "group": "archiwum",
       "stage": 11,
-      "status": "planned",
-      "description": "Fotografie, ryciny, dokumenty i zabytki z opisami pochodzenia."
+      "status": "in-progress",
+      "description": "Pierwszy obiekt muzealny i odnośniki do dokumentacji fotograficznej."
     },
     {
       "slug": "encyklopedia",
