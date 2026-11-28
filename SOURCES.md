@@ -32,3 +32,12 @@ Nie nadajemy im odrębnych ID źródeł do momentu ustalenia tożsamości biblio
 ## Zasady rozbudowy
 
 Dodawać zweryfikowane wydanie, autora, datę, instytucję i sygnaturę, odnośnik, język, zakres, status dostępu, prawa oraz relację do innych wydań. Wskazywać źródło identyfikacji. Nie udostępniać prywatnych archiwów. Nie deklarować kompletności bez kontroli. Rejestr ma służyć wyszukiwaniu i cytowaniu, nie zastępuje krytyki źródeł.
+
+## DK-SRC-0002–0005 — źródła do biografii Lorentza
+
+- DK-SRC-0002: Kazimierz Nitsch, *Friedrich Lorentz*, 1937, Język Polski, XXII, s. 97–101. [Dostęp](https://kaszebi.rastko.net/?p=275). Nekrolog; odczytano nagłówek i fragmenty indeksowanego tekstu, nie sprawdzono skanu pierwodruku.
+- DK-SRC-0003: Anna Kwaśniewska, *Friedrich Wilhelm Lorentz jako etnograf*, 2017. [Dostęp](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG8c767548fc7c48688ea24191acade0c0/Kwasniewska_Anna_Friedrich_W_Lorentz_jako_etnograf_2017.pdf). Opracowanie wtórne; odczyt tekstu wersji repozytoryjnej. Zrzuty PDF niedostępne.
+- DK-SRC-0004: Benno Pubanz, *Dr. Friedrich Lorentz (1870 bis 1937)*, 2017, Jahrbuch Güstrow, s. 198–200. [Dostęp](https://www.jahrbuch-guestrow.de/files/pdf/2017/Guestrow-JB-2017_Pubanz_Lorentz.pdf). Opracowanie wtórne; odczyt tekstu. Zrzut PDF niedostępny.
+- DK-SRC-0005: Deutsche Biographie, *Lorentz, Friedrich (GND 131028782)*. [Dostęp](https://www.deutsche-biographie.de/131028782.html). Rekord normatywny; sprzeczne daty dzienne. Bez weryfikacji dokumentów stanu cywilnego.
+
+28.11.2026: sprawdzono biogram z 1934 r., s. XVII (PDF 14) oraz tablicę portretów (PDF 13) DK-SRC-0001. Portret bardzo słabo czytelny. Daty dzienne pozostają nierozstrzygnięte. Nie publikujemy portretów bez pewnego pochodzenia i praw.
