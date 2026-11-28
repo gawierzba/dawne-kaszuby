@@ -53,3 +53,7 @@ Makieta 2.1 stała się podstawą strony głównej w docs/index.html. Dodano pow
 ## Wzorzec karty publikacji 2.4.1
 
 Dwukolumnowe otwarcie, pas metadanych, boczny spis sekcji, numerowane części i przypisy z odnośnikami; na telefonie jedna kolumna. Osobny CSS publication.css. Plansza typograficzna jawnie nie jest reprodukcją; lokalne skany pozostają otwarte.
+
+## Wzorzec biografii 2.4.2
+
+Układ redakcyjny z pasem faktów, chronologicznym wykazem prac, boczną nawigacją i osobnym porównaniem sprzecznych świadectw. CSS biography.css. Cytat typograficzny jest oznaczony jako cytat, a nie reprodukcja portretu. Dostosowanie do telefonu przez jedną kolumnę; testy wizualne pozostają otwarte.
